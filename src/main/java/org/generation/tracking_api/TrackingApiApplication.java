@@ -1,4 +1,4 @@
-package ong.generation.tracking_api;
+package org.generation.tracking_api;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
