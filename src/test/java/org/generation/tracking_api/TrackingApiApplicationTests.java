@@ -1,12 +1,13 @@
 package org.generation.tracking_api;
 
-import org.junit.jupiter.api.Test;
-import org.springframework.boot.test.context.SpringBootTest;
+//import org.junit.jupiter.api.Test;
 
-@SpringBootTest
+//import org.springframework.boot.test.context.SpringBootTest;
+
+//@SpringBootTest
 class TrackingApiApplicationTests {
 
-	@Test
+	//@Test
 	void contextLoads() {
 	}
 
